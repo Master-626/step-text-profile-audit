@@ -1,0 +1,17 @@
+{
+  "effective_profile": "legacy-ascii",
+  "errors": [],
+  "exit_code": 0,
+  "file_size": 6809,
+  "findings": [],
+  "implementation_level": "2;1",
+  "omitted_findings": 0,
+  "raw_non_ascii_bytes": 0,
+  "raw_non_ascii_spans": 0,
+  "requested_profile": "legacy-ascii",
+  "schema_version": 1,
+  "scope": "Raw-byte profile only; no EXPRESS, geometry, escaped string validity, or receiver compatibility certification.",
+  "sha256": "1f9303cc2a63685c8926d624a772c981b2b2a38231868b40d323d453c7dcbf5b",
+  "status": "no_raw_byte_profile_mismatch",
+  "strings_containing_raw_non_ascii": 0
+}

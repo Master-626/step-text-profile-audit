@@ -1,0 +1,56 @@
+{
+  "effective_profile": "legacy-ascii",
+  "errors": [
+    "invalid_UTF8_at_byte_717"
+  ],
+  "exit_code": 2,
+  "file_size": 7033,
+  "findings": [
+    {
+      "byte_column": 2,
+      "byte_offset": 648,
+      "context": "string",
+      "entity_id": "7",
+      "entity_type": "PRODUCT",
+      "line": 18,
+      "raw_byte_count": 71
+    },
+    {
+      "byte_column": 1,
+      "byte_offset": 720,
+      "context": "string",
+      "entity_id": "7",
+      "entity_type": "PRODUCT",
+      "line": 19,
+      "raw_byte_count": 49
+    },
+    {
+      "byte_column": 2,
+      "byte_offset": 773,
+      "context": "string",
+      "entity_id": "7",
+      "entity_type": "PRODUCT",
+      "line": 20,
+      "raw_byte_count": 71
+    },
+    {
+      "byte_column": 1,
+      "byte_offset": 845,
+      "context": "string",
+      "entity_id": "7",
+      "entity_type": "PRODUCT",
+      "line": 21,
+      "raw_byte_count": 49
+    }
+  ],
+  "implementation_level": "2;1",
+  "omitted_findings": 0,
+  "raw_non_ascii_bytes": 240,
+  "raw_non_ascii_spans": 4,
+  "requested_profile": "declared",
+  "schema_version": 1,
+  "scope": "Raw-byte profile only; no EXPRESS, geometry, escaped string validity, or receiver compatibility certification.",
+  "sha256": "e6522c259f4fb76043cfbabfc82945713cb7400fb7cd1846fb17b512494de8fb",
+  "status": "inconclusive",
+  "strings_containing_raw_non_ascii": 2
+}

@@ -1,0 +1,71 @@
+{
+  "freecad_version": [
+    "1",
+    "0",
+    "0"
+  ],
+  "occt_version": "7.8.1",
+  "source_volume_mm3": 6000,
+  "roundtrip": {
+    "native-unicode.stp": [
+      {
+        "label": "连接板_日本語_가_π",
+        "volume_mm3": 6000.0,
+        "valid": true,
+        "solids": 1,
+        "source_label": "连接板_日本語_가_π",
+        "exact_label_match": true
+      }
+    ],
+    "native-ascii.stp": [
+      {
+        "label": "Plate_demo",
+        "volume_mm3": 6000.0,
+        "valid": true,
+        "solids": 1,
+        "source_label": "Plate_demo",
+        "exact_label_match": true
+      }
+    ],
+    "derived-escaped.stp": [
+      {
+        "label": "连接板_日本語_가_π",
+        "volume_mm3": 6000.0,
+        "valid": true,
+        "solids": 1,
+        "source_label": "连接板_日本語_가_π",
+        "exact_label_match": true
+      }
+    ],
+    "derived-modern-header.stp": [
+      {
+        "label": "连接板_日本語_가_π",
+        "volume_mm3": 6000.0,
+        "valid": true,
+        "solids": 1,
+        "source_label": "连接板_日本語_가_π",
+        "exact_label_match": true
+      }
+    ],
+    "native-long-unicode.stp": [
+      {
+        "label": "甲乙丙丁甲乙丙丁甲乙丙丁甲乙丙丁甲乙丙丁甲乙丙䶊甲乙丙丁甲乙丙丁甲乙丙丁甲乙丙丁",
+        "volume_mm3": 6000.0,
+        "valid": true,
+        "solids": 1,
+        "source_label": "甲乙丙丁甲乙丙丁甲乙丙丁甲乙丙丁甲乙丙丁甲乙丙丁甲乙丙丁甲乙丙丁甲乙丙丁甲乙丙丁",
+        "exact_label_match": false
+      }
+    ],
+    "native-ascii-apostrophe.stp": [
+      {
+        "label": "Part 'A'",
+        "volume_mm3": 6000.0,
+        "valid": true,
+        "solids": 1,
+        "source_label": "Part 'A', rev 2",
+        "exact_label_match": false
+      }
+    ]
+  }
+}

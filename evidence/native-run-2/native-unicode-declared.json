@@ -1,0 +1,90 @@
+{
+  "effective_profile": "legacy-ascii",
+  "errors": [],
+  "exit_code": 1,
+  "file_size": 6844,
+  "findings": [
+    {
+      "byte_column": 15,
+      "byte_offset": 647,
+      "context": "string",
+      "entity_id": "7",
+      "entity_type": "PRODUCT",
+      "line": 17,
+      "raw_byte_count": 9
+    },
+    {
+      "byte_column": 25,
+      "byte_offset": 657,
+      "context": "string",
+      "entity_id": "7",
+      "entity_type": "PRODUCT",
+      "line": 17,
+      "raw_byte_count": 9
+    },
+    {
+      "byte_column": 35,
+      "byte_offset": 667,
+      "context": "string",
+      "entity_id": "7",
+      "entity_type": "PRODUCT",
+      "line": 17,
+      "raw_byte_count": 3
+    },
+    {
+      "byte_column": 39,
+      "byte_offset": 671,
+      "context": "string",
+      "entity_id": "7",
+      "entity_type": "PRODUCT",
+      "line": 17,
+      "raw_byte_count": 2
+    },
+    {
+      "byte_column": 44,
+      "byte_offset": 676,
+      "context": "string",
+      "entity_id": "7",
+      "entity_type": "PRODUCT",
+      "line": 17,
+      "raw_byte_count": 9
+    },
+    {
+      "byte_column": 54,
+      "byte_offset": 686,
+      "context": "string",
+      "entity_id": "7",
+      "entity_type": "PRODUCT",
+      "line": 17,
+      "raw_byte_count": 9
+    },
+    {
+      "byte_column": 64,
+      "byte_offset": 696,
+      "context": "string",
+      "entity_id": "7",
+      "entity_type": "PRODUCT",
+      "line": 17,
+      "raw_byte_count": 3
+    },
+    {
+      "byte_column": 68,
+      "byte_offset": 700,
+      "context": "string",
+      "entity_id": "7",
+      "entity_type": "PRODUCT",
+      "line": 17,
+      "raw_byte_count": 2
+    }
+  ],
+  "implementation_level": "2;1",
+  "omitted_findings": 0,
+  "raw_non_ascii_bytes": 46,
+  "raw_non_ascii_spans": 8,
+  "requested_profile": "declared",
+  "schema_version": 1,
+  "scope": "Raw-byte profile only; no EXPRESS, geometry, escaped string validity, or receiver compatibility certification.",
+  "sha256": "267310ec87835144a00b7fcea3c86ebf8bdda15a3952f78cd33e7fa086df9676",
+  "status": "raw_non_ascii_under_ascii_profile",
+  "strings_containing_raw_non_ascii": 2
+}
